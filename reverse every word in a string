@@ -1,0 +1,9 @@
+def reverse(s):#function to reverse each word
+    words=s.split()#split string into words
+    for i in range(len(words)):#loop through each word
+        words[i]=words[i][::-1]#reverse each word
+    ans=" ".join(words)#join words with space
+    return ans#return result
+
+s="sky is blue"#input
+print(reverse(s))#Output: "yks si eulb"
